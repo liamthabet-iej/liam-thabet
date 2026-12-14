@@ -24,10 +24,12 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);fon
 a{color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .wrap{max-width:760px;margin:0 auto;padding:0 24px}
-header.top{display:flex;justify-content:space-between;gap:16px;padding:28px 0;font-family:var(--sans);font-size:15px}
-header.top nav{display:flex;gap:20px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:28px 0;font-family:var(--sans);font-size:15px}
+header.top nav{display:flex;align-items:center;gap:20px}
 header.top a{text-decoration:none;color:var(--muted)}
 header.top a:hover{color:var(--ink)}
+#theme-btn{font:inherit;font-size:13px;border:1px solid var(--rule);background:transparent;color:var(--muted);padding:4px 12px;border-radius:999px;cursor:pointer}
+#theme-btn:hover{color:var(--ink);border-color:var(--ink)}
 .hero{padding:56px 0 48px;border-bottom:1px solid var(--rule)}
 .hero h1{font-weight:400;font-size:clamp(40px,8vw,72px);line-height:1.05;letter-spacing:-.02em;margin:0 0 24px}
 .hero p{font-size:clamp(20px,3vw,24px);line-height:1.45;max-width:30em;margin:0;color:var(--ink)}
@@ -68,7 +70,7 @@ section:last-of-type{border-bottom:0}
 <div class="wrap">
   <header class="top">
     <span>Liam Thabet</span>
-    <nav aria-label="Navigation"><a href="#travaux">Travaux</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Navigation"><a href="#travaux">Travaux</a><a href="#apropos">À propos</a><a href="#contact">Contact</a><button type="button" id="theme-btn">Mode clair</button></nav>
   </header>
 
   <div class="hero">
@@ -211,6 +213,20 @@ bar.addEventListener('click',e=>{
   active = b.dataset.f; renderFilters(); renderList();
 });
 renderFilters(); renderList();
+
+const themeBtn = document.getElementById('theme-btn');
+const root = document.documentElement;
+const isDark = () => root.dataset.theme === 'dark' || (!root.dataset.theme && matchMedia('(prefers-color-scheme:dark)').matches);
+function updateThemeBtn(){ themeBtn.textContent = isDark() ? 'Mode clair' : 'Mode sombre'; }
+const savedTheme = localStorage.getItem('theme');
+if(savedTheme) root.dataset.theme = savedTheme;
+updateThemeBtn();
+themeBtn.addEventListener('click', () => {
+  const next = isDark() ? 'light' : 'dark';
+  root.dataset.theme = next;
+  localStorage.setItem('theme', next);
+  updateThemeBtn();
+});
 </script>
 </body>
 </html>
