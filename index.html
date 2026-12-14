@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Liam Thabet, étudiant en journalisme</title>
+<meta name="claude:search" content="Portfolio d'un étudiant en journalisme de l'IEJ Marseille : présentation, sélection de réalisations filtrables par format (reportage TV, radio, article, portrait) et contact. Ressemble à un site personnel de jeune reporter à la recherche d'un stage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef1f2; --ink:#14202b; --muted:#566673; --rule:#c5ced4; --accent:#1f4e8c; --chip:#e1e7ea;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif; --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#10181f;--ink:#e6ecef;--muted:#93a3ae;--rule:#2a3943;--accent:#8ab8ec;--chip:#1a2630}
+}
+:root[data-theme="dark"]{--bg:#10181f;--ink:#e6ecef;--muted:#93a3ae;--rule:#2a3943;--accent:#8ab8ec;--chip:#1a2630}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 24px}
+header.top{display:flex;justify-content:space-between;gap:16px;padding:28px 0;font-family:var(--sans);font-size:15px}
+header.top nav{display:flex;gap:20px}
+header.top a{text-decoration:none;color:var(--muted)}
+header.top a:hover{color:var(--ink)}
+.hero{padding:56px 0 48px;border-bottom:1px solid var(--rule)}
+.hero h1{font-weight:400;font-size:clamp(40px,8vw,72px);line-height:1.05;letter-spacing:-.02em;margin:0 0 24px}
+.hero p{font-size:clamp(20px,3vw,24px);line-height:1.45;max-width:30em;margin:0;color:var(--ink)}
+.hero .meta{font-family:var(--sans);font-size:15px;color:var(--muted);margin-top:20px}
+section{padding:48px 0;border-bottom:1px solid var(--rule)}
+h2{font-weight:600;font-size:28px;margin:0 0 8px;letter-spacing:-.01em}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 8px;font-family:var(--sans)}
+.filters button{font:inherit;font-size:14px;border:1px solid var(--rule);background:transparent;color:var(--ink);padding:6px 14px;border-radius:999px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+ul.work{list-style:none;margin:0;padding:0}
+.work li{padding:28px 0;border-top:1px solid var(--rule)}
+.work li:first-child{border-top:0}
+.work h3{font-size:26px;line-height:1.25;font-weight:600;margin:0 0 6px;letter-spacing:-.01em}
+.work h3 a{text-decoration:none}
+.work h3 a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.work .by{font-family:var(--sans);font-size:14px;color:var(--muted);margin-bottom:10px}
+.work .by b{font-weight:600;color:var(--ink)}
+.work p{margin:0;max-width:34em;font-style:italic;color:var(--muted)}
+.work .txt p{font-style:normal;color:var(--ink);margin:0 0 1em;max-width:34em}
+.work details{margin-top:14px}.work summary{cursor:pointer;font-family:var(--sans);font-size:15px;color:var(--accent)}.work .txt{margin-top:16px;padding-left:16px;border-left:2px solid var(--rule)}
+.tag{display:inline-block;background:var(--chip);border-radius:4px;padding:1px 8px;margin-left:8px;font-size:13px}
+.about p{max-width:34em}
+.about dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 24px;font-family:var(--sans);font-size:15px;margin:28px 0 0}
+.about dt{color:var(--muted)}
+.about dd{margin:0}
+.contact a.mail{display:inline-block;font-size:clamp(24px,5vw,36px);color:var(--accent);text-underline-offset:6px}
+.contact ul{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px 24px;font-family:var(--sans);font-size:15px}
+footer{padding:32px 0 48px;font-family:var(--sans);font-size:13px;color:var(--muted)}
+section:last-of-type{border-bottom:0}
+@media (max-width:520px){body{font-size:18px}.about dl{grid-template-columns:1fr}.about dt{margin-top:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span>Liam Thabet</span>
+    <nav aria-label="Navigation"><a href="#travaux">Travaux</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <div class="hero">
+    <h1>Liam Thabet</h1>
+    <p>Étudiant en 3e année de journalisme à l’IEJ Marseille, titulaire d’une licence d’histoire. Je réalise des reportages vidéo, des chroniques radio et des articles, avec un goût pour la politique nationale et internationale.</p>
+    <div class="meta">Marignane · Disponible dès maintenant pour un stage de quatre mois</div>
+  </div>
+
+  <section id="travaux">
+    <h2>Mes réalisations</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filtrer par format"></div>
+    <ul class="work" id="work"></ul>
+  </section>
+
+  <section id="apropos" class="about">
+    <h2>À propos</h2>
+    <p>Curieux et engagé, j’aime le terrain. Je me forme au journalisme à l’IEJ Marseille après une licence d’histoire (Pouvoirs et sociétés). Je fais une veille quotidienne de l’actualité et des médias, et j’aime les documentaires, les enquêtes et les podcasts.</p>
+    <dl>
+      <dt>Sujets</dt><dd>Politique nationale et internationale, histoire, société</dd>
+      <dt>Formats</dt><dd>Reportage vidéo, radio, presse écrite et web, fact-checking</dd>
+      <dt>Outils</dt><dd>DaVinci Resolve, réseaux sociaux (Instagram, TikTok)</dd>
+      <dt>Langues</dt><dd>Français, anglais (B2), espagnol (B1)</dd>
+      <dt>Formation</dt><dd>Bachelor 3 Journalisme, IEJ MediaSchool Marseille (2026-2027) ; Licence d’histoire, Aix-en-Provence</dd>
+    </dl>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Un stage à proposer, un sujet à me confier ? Écrivez-moi.</p>
+    <a class="mail" href="mailto:thabet.liam.pro@gmail.com">thabet.liam.pro@gmail.com</a>
+    <ul>
+      <li><a href="https://www.iej3d.mediaschool-marseille.com/2026/11/26/manifestation-etudiante-du-19-novembre-meme-si-berton-le-veut-pas-nous-on-est-la-dans-la-rue-la-lutte-continue/" target="_blank" rel="noopener">Mon article sur le site de l’IEJ</a></li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Liam Thabet</footer>
+</div>
+
+<script>
+/* ===== À MODIFIER : vos réalisations =====
+   format : Enquête, Reportage, Entretien, Vidéo ou Audio (ou vos propres catégories)
+   url : lien vers l’article, ou vers un PDF archivé
+   contexte : une phrase sur l’angle, l’exclusivité ou l’impact */
+const WORKS = [
+  {id:"bf", titre:"Black Friday : les Marseillais retrouvent leur pouvoir d’acheter", media:"Terrasses du Port, Marseille", date:"Novembre 2026", format:"Reportage écrit", url:"", contexte:"Trois jours dans un centre commercial pour mesurer le pouvoir d’achat des Marseillais, à travers les témoignages de parents, de retraités et d’étudiants."},
+  {titre:"Manifestation étudiante du 19 novembre : « Même si Berton le veut pas nous on est là ! », dans la rue la lutte continue.", media:"IEJ Marseille", date:"26 novembre 2026", format:"Article web", url:"https://www.iej3d.mediaschool-marseille.com/2026/11/26/manifestation-etudiante-du-19-novembre-meme-si-berton-le-veut-pas-nous-on-est-la-dans-la-rue-la-lutte-continue/", contexte:"Article publié sur le site de l’IEJ Marseille à propos de la manifestation étudiante du 19 novembre."},
+  {id:"pa", titre:"Adriane Alena, la danseuse qui a tout quitté pour le Hip-Hop", media:"Marseille", date:"Octobre 2026", format:"Portrait", url:"", contexte:"Même personnage, deux approches : ici, le portrait à la troisième personne. Le parcours d’une danseuse de 24 ans, de l’abandon des études à son rêve de scène."},
+  {id:"te", titre:"« Dans les clips, on est dans l’ombre de l’artiste. J’ai compris que ce n’était pas ma voie »", media:"Propos recueillis", date:"2026", format:"Témoignage", url:"", contexte:"Même personnage, deux approches : ici, sa voix seule, propos recueillis et mis en forme à la première personne sur l’envers du décor des clips."},
+  {id:"ha", titre:"« Le roi de Belgique est de retour ! » Le rappeur Hamza réédite Zombie Life pour ses 10 ans", media:"Actualité rap", date:"Novembre 2026", format:"Article web", url:"", contexte:"Article d’actualité musicale : annonce, réactions des fans sur X, et pistes sur la suite de la carrière du rappeur belge."}
+];
+/* ========================================= */
+const TEXTES = {
+bf:`Du 27 au 29 novembre 2026, le centre commercial des Terrasses du Port à Marseille a vibré au rythme du Black Friday. L'affluence du week-end révèle surtout l'état réel du pouvoir d'achat des Marseillais : pour la majorité des familles, faire de bonnes affaires n'est plus un loisir mais une nécessité financière.
+
+L’air sent le caramel chaud et le parfum vanillé qui s'échappent des boutiques de gourmandises et de cosmétiques. Sous les néons blancs des Terrasses du Port, une marée humaine piétine le carrelage brillant qui reflète les guirlandes lumineuses déjà installées pour les fêtes de fin d’année. Pendant trois jours, du 27 au 29 novembre, Les Terrasses du Port affichent une forte affluence. Des vitrines exposent des publicités qui soldent jusqu’à -70% certaines collections d'hiver. L’attente et l’envie de faire des bonnes affaires gagnent toutes les allées du bâtiment, mais les tickets de caisse racontent une histoire bien plus nuancée.
+
+Derrière cette impatience et cette joie se cache en effet une réalité économique cruelle : la hausse du coût de la vie qui pèse fort sur le pouvoir d'achat des marseillais. Cette année les consommateurs ne viennent plus dépenser par plaisir, mais ils calculent chaque euro qu'ils sortent de leur portefeuille. Les enseignes essayent d’attirer des clients avec des prix cassés. C'est une tentative de sauvetage inespérée pour permettre à des parents de couvrir le sapin de cadeaux pour Noël, période durant laquelle les prix ont tendance à remonter en flèche malgré des bonnes offres chez quelques enseignes. Pour beaucoup de marseillais, le pouvoir d'achat dicte désormais le calendrier de l'année. « C’est nécessaire pour nous ce Black Friday » admet Olivier, 49 ans, père de deux enfants de 18 et 14 ans, « On ne peut pas se permettre d’acheter les cadeaux pour nos enfants au dernier moment ou en dehors des périodes de soldes, c’est trop cher ! » L'urgence financière oblige des parents à s’y prendre à l’avance.
+
+De l’autre côté du premier étage, l'ambiance se fait nettement plus légère devant les grandes boutiques de prêt-à-porter, là où le pouvoir d'achat se mesure aussi par le renoncement. Deux jeunes retraités, qui profitent de leur temps libre en ce vendredi après-midi, marchent tranquillement autour des manteaux d'hiver épais. Ils touchent la laine douce des écharpes, comparent les matières des vêtements, cherchent des pulls en cachemire, vérifient les prix, et cherchent sur l’étiquette quelle couleur correspond à quel pourcentage de remise. Ils savourent le monde présent comme un spectacle gratuit et particulièrement vivant face à la rade de Marseille qui scintille sous le soleil d’automne. « On aime ces moments d’effervescence quand il arrive la fin de l’année. On est tous réunis autour de la même chose, on aime voir les gens sourire, ça nous change d’être tous les deux à la maison » s’exclament en chÅ“ur Patrick et Nadine, le couple de retraités de 66 et 64 ans. Mais ils n’oublient pas le but du Black Friday ! « On vient aussi voir s’il y a des offres intéressantes pour notre petit-fils ». Le simple lèche-vitrines suffit parfois amplement au bonheur de ceux qui refusent d'entamer leur budget.
+
+Quelques mètres plus loin, la stratégie change radicalement : c’est le repérage pour une génération connectée qui contourne la baisse du pouvoir d'achat par une technique surprenante, celle du marché de la seconde main. Un étudiant dégaine son téléphone devant une paire de chaussures en promotion dont le prix de base dépasse les 200 euros, trop chère pour lui, même si elle est maintenant affichée au prix de 130 euros. Il prend une photo de l’objet convoité puis ouvre l'application Vinted pour y faire une recherche par image. Le magasin physique devient soudain une cabine d'essayage géante. Il vérifie sa pointure exacte avant de commander le même modèle, trois fois moins cher. « Je n’achète plus en magasin. C’est devenu trop cher. 200 euros pour une paire de chaussures, 60 euros pour un pantalon ou 50 euros pour un t-shirt c’est hors de prix, j’ai à peine 300 euros de bourse et je ne peux même pas travailler à côté de mes études. » déclare Hugo, 20 ans, en licence 3 de droit à Aix-en-Provence, « je me rabats sur Vinted parce que, grâce à la recherche par images, je peux retrouver une paire de chaussures pour 60 euros au lieu de 200 en magasin, ça change la vie et c’est plus écologique. » La débrouille numérique défie ouvertement les géants du commerce traditionnel.
+
+Le constat devient beaucoup plus amer près des caisses des grandes enseignes de distribution textile, où la fracture sociale s'expose au grand jour. Les visages se crispent au moment de sortir la carte bancaire ou le portemonnaie. Une mère d’un étudiant dont les frais de scolarité et de logement prennent l'essentiel du revenu mensuel, recompte ses billets froissés serrés dans sa main, avant de valider ses achats. Avec la baisse du pouvoir d'achat, les foyers les plus modestes attendent ce week-end de fin novembre avec impatience pour enfin remplacer des vêtements usés. « Quand on est une mère seule avec deux enfants et qu’on a pas beaucoup d’aides financières, honnêtement c’est dur. Heureusement qu’il y a le Black Friday sinon je ne pourrais pas acheter des nouveaux vêtements à mes enfants. J’en profite aussi pour me procurer de l’électroménager : il y a de grosses braderies à cette période, on sort un peu la tête de l’eau. » confie Nathalie, 44 ans. Derrière les sourires et la musique des haut-parleurs, la précarité demeure.
+
+Dimanche soir, les rideaux métalliques tombent sur les dernières boutiques encore éclairées. Les agents d’entretien balaient des dizaines de tickets de caisse froissés qui restent sur le sol ; les allées retrouvent peu à peu leur calme habituel après soixante-douze heures bruyantes. Les sacs pleins quittent le quartier de la Joliette en direction des quartiers nord et sud de la cité phocéenne emportant avec eux les petits plaisirs arrachés à l'inflation. Le Black Friday s’achève sur ce week-end enjoué : dès demain matin, les étiquettes retrouveront leur prix d'origine, et les Marseillais, la réalité de leur fin de mois.`,
+pa:`À l’âge de 18 ans, elle a mis un terme à ses études pour se consacrer pleinement à sa passion, le Hip-Hop. Aujourd’hui, il ne lui reste que quelques étapes avant de réaliser son rêve, celui de devenir danseuse professionnelle.
+
+Sur scène, elle incarne un rayon de soleil, une boule d’énergie. Dans la vie de tous les jours, c’est pareil : « Je viens de sortir d’un cours je suis épuisée ! » toujours en sautillant et en lâchant un grand sourire contagieux. Cette passion qui l’anime et cette énergie au quotidien, elle l’a depuis sa tendre enfance, quand elle a commencé la danse en 2007 à l’âge de 6 ans. Cette année là, Adriane Alena commence les cours de danse et se passionne rapidement pour le Hip-Hop qui devient sa vocation, sa raison de vivre. À l’âge où les enfants jouent au parc après l’école, elle préférait danser, et dansait même dans la cours de récrée où elle donnait des « pestacles ». Adolescente, son projet devient plus concret : des opportunités s’offrent à elle, des contrats : « dans le monde de la danse on parle de « contrats » quand on a des opportunités de rémunération pour des évènements, des scènes ou des clips musicaux par exemple ». Après avoir passé son Baccalauréat, elle rejoint une licence de Langues, Littératures et Civilisations Étrangères et Régionales (LLCER) en Anglais. Le rythme en licence ne lui permettait plus de danser tous les jours, de tenir sa routine de 20 heures d’entrainements par semaine, alors en janvier elle craque : « J’en avais marre de dormir à peine 5 heures par nuit, de me coucher à minuit pour me lever à 5 heures, alors j’ai abandonné la licence pour me consacrer à la danse à temps plein. ». Adieu la licence, le restaurant universitaire, les amis de la faculté, maintenant son meilleur ami est le Hip-Hop. Pour gagner sa vie elle travaille à côté de la danse : « J’ai commencé à travailler dans un salon d’esthétique, je fais les cils à des femmes, ça me permet de gagner un peu d’argent, et en parallèle j’ai commencé à donner des cours à des jeunes danseuses, ça me permet de continuer avec ma passion j’adore ! »
+
+Un parcours difficile
+
+Il y a 5 ans, Adriane Alena a bien failli mettre un terme à sa carrière. « Je me suis fait opérer il y a quelques années du tibia. J’ai perdu le rythme et la reprise physique nécessite de la kiné, de remobiliser un peu tous ses membres. Je suis repartie de zéro. Avec une grosse période de doutes. Mais les blessures, ça fait partie du jeu. Je n’ai pas pu utiliser mon corps pendant près d’un an. » Une épreuve d’autant plus brutale que ce traumatisme est rarissime : « Le chirurgien m’a dit que ce sont les footballeurs qui ont cette blessure d’habitude, et une personne sur 50 000. » Grâce à de la rééducation intense et son hygiène de vie irréprochable, la Marseillaise finit par remonter la pente.
+
+Dans l’ombre de l’artiste
+
+Une fois remise sur pied, la danseuse replonge dans ses projets. Sa première grande expérience la place devant les caméras, sur le tournage d’un clip vidéo de deux stars internationales : Soolking et Gims. Mais l’industrie musicale et l’envers du décor fait découvrir à Adriane une réalité plus compliquée. « J’ai pu voir l’envers du décor des clips musicaux. En tant que danseuse, on ne se sent pas reconnue à notre juste valeur. On sent qu’on est dans l’ombre de l’artiste. Cette expérience m’a permis de comprendre que je n’aimais pas faire ça. »
+
+Ce qu’elle cherche, c’est direct et la vraie culture Hip-Hop, née dans la rue, dans le Bronx, avec ses valeurs de partage et de vivre-ensemble qu’elle revendique dans sa vie. Elle trouve sa voie lors d’un festival de musique, où l’intensité des répétitions lui plaît, c’est ce qu’elle recherche. Le déclic est immédiat : son objectif n’est pas de figurer dans des clips, mais de danser sur scène pour des artistes. Pour avoir des opportunités, elle multiplie les allers-retours entre Marseille et Paris, mais aussi en Grèce, en Espagne, en Allemagne ou à Londres, d’où elle revient à peine. Un investissement total qui prend l’essentiel de ses revenus : « Tout l’argent gagné est dépensé dans les déplacements. »
+
+Instagram en vitrine, TikTok en boutique
+
+Pour exister dans un milieu ultra-concurrentiel, Adriane Alena a aussi compris les codes de l’époque dans laquelle on vit. À côté des entraînements et des coachings, elle se forge une véritable identité sur les réseaux sociaux. « Mon Instagram est une vitrine, TikTok c’est la boutique », résume-t-elle. Sur TikTok, où elle a plus de 20 000 abonnés, elle publie des vidéos de ses performances qui touchent un large public, tandis que son compte Instagram d’à peine plus de 1000 abonnés lui permet de garder un lien plus direct et plus proche avec sa communauté et ses élèves.
+
+À 24 ans, la jeune femme s’apprête désormais à franchir un nouveau cap. Prochaine étape : passer l’examen d’aptitude technique (EAT) afin d’intégrer un centre de formation et décrocher son diplôme d’État de professeure de danse. Celle qui aurait aimé être guidée par un mentor à ses débuts joue déjà ce rôle auprès de ses jeunes élèves. Elle privilégie la bienveillance plutôt que la dureté du haut niveau. Sans jamais perdre de vue son rêve initial : devenir danseuse professionnelle à part entière avant de se consacrer pleinement à la transmission.
+
+Mardi 27 octobre, par Thabet Liam.`,
+te:`Propos recueillis par Liam Thabet
+
+« Je danse depuis toute petite, j'ai commencé la danse en centre de loisirs, vers l’âge de 4 ans, initiée par ma mère. La danse c’est culturel dans ma famille. Puis en grandissant je me suis penchée sur le hip-hop parce que j'ai beaucoup aimé cette culture. C’est du partage. C'est né dans la rue, dans le Bronx. J’aime ses valeurs comme la transmission ou le partage, ce sont des valeurs que j’incarne.
+
+Je vais très prochainement passer l'examen d'aptitude technique, puis essayer de rentrer en deuxième année dans un centre de formation pour acquérir un diplôme d'État et pouvoir enseigner par la suite. C'est mon prochain objectif à court-terme, mais pour en arriver là, ça a été très dur. Il y a quelques années, je me suis fait opérer du tibia. J’ai perdu le rythme, et la reprise physique a nécessité un travail de kiné énorme pour tout remobiliser, je pouvais plus danser pendant un an. Je suis repartie de zéro, traversant une grosse période de doutes. Mais dans ce milieu, les blessures font partie du jeu. Le plus fou, c'est que cette blessure s'est faite naturellement : le chirurgien m'a expliqué que c'était une blessure majoritairement subies par des footballeurs, et elles ne touchent qu'une personne sur 50 000. Avec le temps, la patience et l'hygiène de vie, on finit par remonter la pente.
+
+Mon objectif premier reste de devenir danseuse professionnelle. Je fais beaucoup de déplacements professionnels à Paris pour les opportunités, les contrats, mais aussi à Londres, en Grèce, en Espagne ou en Allemagne. Les cultures sont tellement différentes c’est enrichissantes et puis les approches de la danse et la culture Hip-Hop varie d’un pays à l’autre. La transmission, j'y viendrai, mais plus tard, une fois que je serai devenue danseuse professionnelle.
+
+Pourtant. Ma première grande expérience a été mauvaise. J’ai dansé dans un clip de pop et rap français avec deux stars internationales : Soolking et Gims. J’ai découvert l'envers du décor. Et j’ai pas du tout apprécié. En tant que danseuse, on ne se sent pas reconnue à notre juste valeur dans ce milieu. On comprend très vite qu’on est très clairement dans l’ombre de l’artiste et ça me plaît pas, je veux me faire un nom. J'ai compris que cette face là de l'industrie ne m'intéressait pas et ne me plaisait pas. En revanche, quand j'ai dansé sur scène lors d'un festival de musique, qui m’a permis de mesurer l'intensité des répétitions, la douleur physique et mentale qu'il faut avoir, ça m'a motivée et je me suis fixé un vrai cap : celui de danser sur scène pour des artistes. J’ai toujours su que je voulais danser pour des artistes, alors j’ai essayé le clip vidéo et la scène lors d’un festival et j’ai vite compris quelle était ma voie.
+
+Aujourd’hui dans mon temps libre j'essaye de transmettre ma technique à mes élèves parce qu’à côté de mes 20h d’entraînements par semaine, je prends le temps d’enseigner à des plus jeunes, bien que ma priorité reste de devenir danseuse professionnelle. La plupart des jeunes viennent pour le loisir, donc je cherche avant tout à instaurer un espace de bien-être dans mes cours, sans les éduquer sur les sacrifices du quotidien pour être danseuse de haut-niveau voire professionnelle. Car la réalité des professionnels, c'est un investissement personnel et financier total : chaque euro gagné finit dans la danse, que ce soit les équipements, les déplacements comme l’essence pour aller à la salle de danse, ou alors les billets de train ou d’avion pour les déplacements et forcément un logement.
+
+J'utilise beaucoup Instagram pour le côté communication et j'utilise beaucoup TikTok pour le côté visuel. Je mets mon travail en avant grâce aux vidéos sur Instagram puisque j'ai mes élèves et des gens qui me suivent. Mon Instagram est une vitrine, TikTok c’est la boutique. Je cumule plus de 20.000 abonnés sur ce dernier donc il est vrai qu'il y a pas mal d’audience, tandis que sur Instagram on est plus sur une petite communauté.
+
+Si un jeune veut se lancer sur mes traces, je lui dirais qu’il faut être prêt à faire des sacrifices et à s'investir pleinement. Je conseille de se fixer des objectifs, d'être polyvalent, et de s'entourer de personnes du même milieu. Mentalement, il faut rester soi-même et aider les autres. Je suis consciente que je n’ai pas la plus grosse légitimité, mais moi, j’aurais aimé que quelqu’un qui a de l’expérience me guide dans ce monde-là. »`,
+ha:`Samedi 31 octobre, le rappeur belge Hamza le « Saucegod » annonçait la réédition du deuxième projet musical de sa carrière, le désormais iconique Zombie Life pour ce mercredi 4 novembre à minuit. C’est une réédition qui va faire plaisir aux fans de la première heure, qui étaient là quand il n’était pas la star du rap francophone qu’il est aujourd’hui. Zombie Life (10 Years Anniversary) est maintenant disponible sur toutes les plateformes musicales, il contient 9 morceaux, dont 8 totalement inédits qui ont été produits en 2016.
+
+Annoncé le samedi 31 octobre pour une sortie dans la nuit de mardi 3 à mercredi 4 novembre par Hamza dans une publication sur X où il écrit « Zombie Life - The Unreleased, mercredi minuit - Happy extended Halloween » (@HamzaSauceGod). Cela fait maintenant plusieurs années que les fans de la première heure suppliaient Hamza de revenir au son qu’il produisait en 2015-2016, le Saucegod les a écouté. Ce projet vient concrétiser une attente de longue date. Parmi les 8 titres totalement inédits figurent 2 « Grails », des graals en français. Dans le langage Hip-Hop, le terme « Grail » est utilisé pour parler d’extraits musicaux dont le morceau entier n’est pas sorti ou n’a pas fuité. Ces deux extraits qu’Hamza avait révélés il y a quelques années, et que les fans découvrent enfin, sont Détails et Mêmes Envies.
+
+Une réédition qui fait l’unanimité
+
+La réédition de Zombie Life fait l’unanimité auprès des fans d’Hamza et des auditeurs de rap francophone qui n’accrochent pas forcément avec la musique produite par le Belge d’habitude. Sur X, les réactions des fans submergent le réseau social, si bien que le terme « Hamza » a fini dans les tendances France de l’application. On peut y lire des réactions comme « J’attends plus rien de Hamza c’est bon il m’a donné tout ce que je voulais, le reste maintenant c’est que du bonus juste merci d’avoir été un des artistes les plus importants de ma vie sur ces 10 dernières années » s’enthousiaste monkeyDju_ sur X ou encore « Hamza a sorti une archive mixtape avec que des sons qui datent de 10 ans en arrière et c’est l’un des projets les plus actuels que j’ai entendu cette année » s’exclame askbouyanis sur X. La réédition fait donc l’unanimité auprès des fans et des auditeurs de rap qui habituellement ne sont pas séduits par sa proposition musicale : « Y’a pas un son de la réedition qui est mauvais Hamza qui es-tu ? » écrit par Tounsimaxx, un fan de SCH et PNL.
+
+Quelle sera la suite ? Santa Sauce 3 en décembre ?
+
+Alors que décembre approche et que les 10 ans d’anniversaire du premier opus de Santa Sauce aussi, est-il envisageable que le rappeur belge annonce un nouveau Santa Sauce qui viendrait boucler une trilogie ? Il est naturel de croire à un 3ème projet de ce nom car Hamza joue de cette attente et de cet engouement des fans. Après avoir sorti par surprise le premier Santa Sauce en 2016, puis le second en 2019, chaque année les fans espèrent que le Saucegod sorte par surprise le troisième opus qui viendrait clôturer une trilogie. Mais cette année, l’attente est encore plus fort. En effet, le premier volume est sorti il y a 10 ans et il vient tout juste de sortir une réédition anniversaire pour une mixtape parue il y a 10 ans, alors pourquoi pas Santa Sauce troisième du nom ?
+
+En tout cas, le rappeur est déjà retourné au studio, pour préparer son prochain album, d’après Lucozi, son producteur actuel.`
+};
+const list = document.getElementById('work');
+const bar = document.getElementById('filters');
+let active = 'Tout';
+
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+function renderList(){
+  list.innerHTML = WORKS.filter(w=>active==='Tout'||w.format===active).map(w=>
+    `<li><h3>${w.url?`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.titre)}</a>`:esc(w.titre)}</h3>
+     <div class="by"><b>${esc(w.media)}</b>, ${esc(w.date)}<span class="tag">${esc(w.format)}</span></div>
+     <p>${esc(w.contexte)}</p>${TEXTES[w.id]?`<details><summary>Lire le texte</summary><div class="txt">${TEXTES[w.id].split('\n\n').map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>`:''}</li>`).join('');
+}
+function renderFilters(){
+  const formats = ['Tout', ...new Set(WORKS.map(w=>w.format))];
+  bar.innerHTML = formats.map(f=>`<button type="button" aria-pressed="${f===active}" data-f="${esc(f)}">${esc(f)}</button>`).join('');
+}
+bar.addEventListener('click',e=>{
+  const b = e.target.closest('button'); if(!b) return;
+  active = b.dataset.f; renderFilters(); renderList();
+});
+renderFilters(); renderList();
+</script>
+</body>
+</html>
