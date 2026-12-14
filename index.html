@@ -48,6 +48,8 @@ ul.work{list-style:none;margin:0;padding:0}
 .work p{margin:0;max-width:34em;font-style:italic;color:var(--muted)}
 .work .txt p{font-style:normal;color:var(--ink);margin:0 0 1em;max-width:34em}
 .work details{margin-top:14px}.work summary{cursor:pointer;font-family:var(--sans);font-size:15px;color:var(--accent)}.work .txt{margin-top:16px;padding-left:16px;border-left:2px solid var(--rule)}
+.video-box{margin-top:16px;position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:8px;border:1px solid var(--rule)}
+.video-box iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
 .tag{display:inline-block;background:var(--chip);border-radius:4px;padding:1px 8px;margin-left:8px;font-size:13px}
 .about p{max-width:34em}
 .about dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 24px;font-family:var(--sans);font-size:15px;margin:28px 0 0}
@@ -109,6 +111,7 @@ section:last-of-type{border-bottom:0}
    url : lien vers l’article, ou vers un PDF archivé
    contexte : une phrase sur l’angle, l’exclusivité ou l’impact */
 const WORKS = [
+  {titre:"Manifestation du 19 novembre", media:"Marseille", date:"Novembre 2026", format:"Reportage vidéo", url:"", youtube:"1aWNYuQbWpU", contexte:"Interview d'un étudiant mobilisé le jeudi 19 novembre qui manifeste contre la loi dite « Permis de tuer » et qui se mobilise pour d'autres luttes étudiantes."},
   {id:"bf", titre:"Black Friday : les Marseillais retrouvent leur pouvoir d’acheter", media:"Terrasses du Port, Marseille", date:"Novembre 2026", format:"Reportage écrit", url:"", contexte:"Trois jours dans un centre commercial pour mesurer le pouvoir d’achat des Marseillais, à travers les témoignages de parents, de retraités et d’étudiants."},
   {titre:"Manifestation étudiante du 19 novembre : « Même si Berton le veut pas nous on est là ! », dans la rue la lutte continue.", media:"IEJ Marseille", date:"Novembre 2026", format:"Article web", url:"https://www.iej3d.mediaschool-marseille.com/2026/11/26/manifestation-etudiante-du-19-novembre-meme-si-berton-le-veut-pas-nous-on-est-la-dans-la-rue-la-lutte-continue/", contexte:"Article publié sur le site de l’IEJ Marseille à propos de la manifestation étudiante du 19 novembre."},
   {id:"pa", titre:"Adriane Alena, la danseuse qui a tout quitté pour le Hip-Hop", media:"Marseille", date:"Octobre 2026", format:"Portrait", url:"", contexte:"Ici, le portrait à la troisième personne. Le parcours d’une danseuse de 24 ans, de l’abandon des études à son rêve de scène."},
@@ -196,7 +199,7 @@ function renderList(){
   list.innerHTML = WORKS.filter(w=>active==='Tout'||w.format===active).map(w=>
     `<li><h3>${w.url?`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.titre)}</a>`:esc(w.titre)}</h3>
      <div class="by"><b>${esc(w.media)}</b>, ${esc(w.date)}<span class="tag">${esc(w.format)}</span></div>
-     <p>${esc(w.contexte)}</p>${TEXTES[w.id]?`<details><summary>Lire le texte</summary><div class="txt">${TEXTES[w.id].split('\n\n').map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>`:''}</li>`).join('');
+     <p>${esc(w.contexte)}</p>${w.youtube?`<details><summary>Regarder la vidéo</summary><div class="video-box"><iframe src="https://www.youtube.com/embed/${esc(w.youtube)}" allowfullscreen loading="lazy"></iframe></div></details>`:''}${TEXTES[w.id]?`<details><summary>Lire le texte</summary><div class="txt">${TEXTES[w.id].split('\n\n').map(p=>`<p>${esc(p)}</p>`).join('')}</div></details>`:''}</li>`).join('');
 }
 function renderFilters(){
   const formats = ['Tout', ...new Set(WORKS.map(w=>w.format))];
